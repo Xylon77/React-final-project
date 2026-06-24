@@ -1,8 +1,2 @@
-import { useContext } from 'react';
-import { FavoritesContext } from '../context/createFavoritesContext';
-
-export const useFavorites = () => {
-  const context = useContext(FavoritesContext);
-  if (!context) throw new Error('useFavorites must be used within a FavoritesProvider');
-  return context;
-};
+// This file is deprecated. Use useFavorites from FavoritesContext.jsx instead
+export { useFavorites } from '../context/FavoritesContext';

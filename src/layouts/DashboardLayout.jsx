@@ -46,7 +46,7 @@ function DashboardLayout() {
           <h1 className="text-2xl font-black tracking-wider bg-linear-to-r from-teal-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent animate-pulse">
             DevWorkspace
           </h1>
-          <p className="text-[10px] text-teal-400/60 tracking-widest uppercase font-bold mt-1">Northern Shell v2.0</p>
+          <p className="text-[10px] text-teal-400/60 tracking-widest uppercase font-bold mt-1">Zulfiqar's Creation V1</p>
         </div>
 
         <nav className="space-y-2 flex-1">

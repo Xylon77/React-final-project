@@ -1,5 +1,13 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useContext } from 'react';
 import { SettingsContext } from './createSettingsContext';
+
+export const useSettings = () => {
+  const context = useContext(SettingsContext);
+  if (!context) {
+    throw new Error('useSettings must be used within SettingsProvider');
+  }
+  return context;
+};
 
 export const SettingsProvider = ({ children }) => {
   const [settings, setSettings] = useState(() => {
@@ -17,12 +25,12 @@ export const SettingsProvider = ({ children }) => {
     }
   }, [settings]);
 
-  const updateSetting = (key, value) => {
-    setSettings((prev) => ({ ...prev, [key]: value }));
+  const updateSettings = (updates) => {
+    setSettings((prev) => ({ ...prev, ...updates }));
   };
 
   return (
-    <SettingsContext.Provider value={{ settings, updateSetting }}>
+    <SettingsContext.Provider value={{ settings, updateSettings }}>
       {children}
     </SettingsContext.Provider>
   );

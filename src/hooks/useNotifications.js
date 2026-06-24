@@ -1,8 +1,2 @@
-import { useContext } from 'react';
-import { NotificationContext } from '../context/createNotificationContext';
-
-export const useNotifications = () => {
-  const context = useContext(NotificationContext);
-  if (!context) throw new Error('useNotifications must be used within a NotificationProvider');
-  return context;
-};
+// This file is deprecated. Use useNotifications from NotificationContext.jsx instead
+export { useNotifications } from '../context/NotificationContext';

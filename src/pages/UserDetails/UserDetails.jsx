@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { getUserProfile, getUserRepos } from '../../services/githubApi';
-import { useFavorites } from '../../hooks/useFavorites';
+import { useFavorites } from '../../context/FavoritesContext';
 import { useActivity } from '../../hooks/useActivity'; // 1. Import the hook
 
 function UserDetails() {
