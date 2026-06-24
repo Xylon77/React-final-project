@@ -4,9 +4,9 @@ function Favorites() {
   const { favorites, toggleFavorite } = useFavorites();
 
   return (
-    <div className="max-w-7xl mx-auto space-y-8 p-6 text-white">
+    <div className="max-w-7xl mx-auto space-y-8 p-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen">
       <header>
-        <h2 className="text-4xl font-extrabold tracking-tight text-transparent bg-linear-to-r from-white via-slate-200 to-slate-400 bg-clip-text">
+        <h2 className="text-3xl font-bold">
           Your Favorites
         </h2>
         <p className="mt-2 text-sm text-slate-400">Your pinned users and repositories</p>

@@ -6,10 +6,10 @@ function Dashboard() {
   return (
     <div className="max-w-7xl mx-auto space-y-8">
       <header>
-        <h2 className="text-4xl font-extrabold tracking-tight text-transparent bg-linear-to-r from-white via-slate-200 to-slate-400 bg-clip-text">
+        <h2 className="text-3xl font-bold">
           System Core
         </h2>
-        <p className="mt-2 text-sm text-slate-400 max-w-2xl">
+        <p className="mt-2 text-sm text-slate-400 font-bold max-w-2xl">
           Your environmental workspace, secure routing context pools, and dynamic UI meshes are syncing at optimal capacity.
         </p>
       </header>
@@ -19,7 +19,7 @@ function Dashboard() {
         <div className="p-6 bg-slate-900/40 backdrop-blur-md rounded-2xl border border-slate-800/60 shadow-xl shadow-black/20 hover:border-teal-500/30 transition-all duration-300 group">
           <div className="w-8 h-8 rounded-lg bg-teal-500/10 flex items-center justify-center border border-teal-500/20 text-teal-400 mb-4 font-bold text-sm group-hover:scale-110 transition-transform">⚡</div>
           <h3 className="text-lg font-bold text-slate-100 mb-1 group-hover:text-teal-300 transition-colors">Workspace Cluster</h3>
-          <p className="text-xs text-slate-400 leading-relaxed">
+          <p className="text-xs text-slate-400 font-bold leading-relaxed">
             Authentication state verified. Session Status: <span className="text-emerald-400 font-bold drop-shadow-[0_0_6px_rgba(52,211,153,0.3)]">Active</span>
           </p>
         </div>

@@ -24,7 +24,7 @@ function App() {
       <NotificationProvider>
       <FavoritesProvider>
       <Router>
-        <div className="min-h-screen bg-slate-950 text-slate-100 transition-colors duration-200">
+        <div className="min-h-screen bg-red-500 dark:bg-blue-900 transition-colors duration-500">
           <Routes>
             {/* Public Gateway authentication vectors */}
             <Route path="/login" element={<Login />} />
