@@ -1,0 +1,44 @@
+import { useState, useEffect } from 'react';
+
+function Collections() {
+  const [collections, setCollections] = useState([]);
+
+  // Load from local storage with robust error handling
+  useEffect(() => {
+    const saved = localStorage.getItem('dev_collections');
+    if (saved) {
+      try {
+        const parsed = JSON.parse(saved);
+        setCollections(parsed);
+      } catch (err) {
+        console.error("Local storage corruption detected", err);
+        localStorage.removeItem('dev_collections'); // Clean up bad data
+      }
+    }
+  }, []);
+
+  return (
+    <div className="max-w-7xl mx-auto space-y-8 p-6">
+      <header>
+        <h2 className="text-4xl font-extrabold tracking-tight text-white">Your Collections</h2>
+        <p className="text-sm text-slate-400 mt-2">Projects you have pinned to your local ledger.</p>
+      </header>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {collections.length > 0 ? (
+          collections.map((repo) => (
+            <div key={repo.id} className="p-6 bg-slate-900/30 rounded-2xl border border-slate-800">
+              <h4 className="text-lg font-bold text-teal-400">{repo.name}</h4>
+              <p className="text-xs text-slate-400 mt-2">{repo.desc}</p>
+              <div className="mt-4 text-xs text-slate-500">Language: {repo.lang}</div>
+            </div>
+          ))
+        ) : (
+          <p className="text-slate-500">No collections found. Go to the Explorer to add some!</p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default Collections;
